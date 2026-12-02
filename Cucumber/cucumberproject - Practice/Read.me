@@ -1,0 +1,24 @@
+# Cucumber BDD Automation Framework
+
+BDD test automation using **Java, Selenium WebDriver, Cucumber, TestNG and Maven**.
+
+## What it tests
+- **Login** (https://practicetestautomation.com/practice-test-login/): valid and invalid credentials
+- **Shopping flow** (https://demowebshop.tricentis.com/): login, search, add to cart, verify cart count, remove item, logout
+
+**3 Scenario Outlines, 2 feature files, 6 data-driven executions.**
+
+## Features
+- Gherkin feature files with Scenario Outlines and Examples tables
+- Before/After hooks and TestNG assertions
+- Tag-based execution: `@Smoke`, `@Sanity`, `@Regression`
+- TestNG runner with HTML, JSON and JUnit reports
+
+## How to run
+1. Clone the repo and open the Cucumber project in your IDE.
+2. Let Maven download dependencies.
+3. Run `RunnerFile.java` as a TestNG test.
+
+Reports are saved in `target/HTMLReports`, `target/JSONReports` and `target/JUnitReports`.
+
+*Use your own test account for the shopping flow.*
