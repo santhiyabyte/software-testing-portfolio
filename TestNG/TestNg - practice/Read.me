@@ -1,0 +1,32 @@
+# TestNG Automation Framework
+
+Test automation practice project using Java, TestNG 7.11.0, Selenium WebDriver 4.49.0 and Maven.
+
+## What it covers
+
+- Test priority and skipping tests with enabled = false
+- Test dependencies with dependsOnMethods
+- Test groups, with a group excluded through testng.xml
+- Suite-level parameters passed from testng.xml with @Parameters
+- Suite setup and teardown with @BeforeSuite and @AfterSuite
+- Data-driven login tests using a DataProvider (array data and Excel data read with Apache POI 5.5.1)
+- Page Object Model using PageFactory and @FindBy
+- Assertions with Assert.assertEquals and Assert.assertNotEquals
+
+## Project structure
+
+- com.TestNg: Dependencies, Mobilephones (groups), OpenBrowser, OpenWebsite (parameters and assertions), TestNg (priority)
+- com.datadriven: DataDriven (login test with 4 data sets), DataDrivenPOI (Excel data reader)
+- com.POM: Login (page object), MainPOM (data-driven test using the page object)
+- TestNg.xml: suite file that runs the classes and sets parameters and groups
+
+## Practice websites
+
+- https://practicetestautomation.com/practice-test-login/
+- Google, Bing and Yahoo home pages (browser tests)
+
+## How to run
+
+1. Clone the repo and open the TestNG project in your IDE.
+2. Let Maven download dependencies.
+3. Right-click TestNg.xml and choose Run As, then TestNG Suite.
